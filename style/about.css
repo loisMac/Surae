@@ -1,0 +1,39 @@
+html, body {
+    height: 100%;
+    background-color: #F25733;
+}
+
+.navbar {
+    background-color: #E7E4DF;
+}
+
+.nav-logo {
+  width: 120px;
+  height: 60px;
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.nav-icon {
+    width: 250px;
+    height: 60px;
+    transition: transform 0.2s ease, filter 0.2s ease;
+    
+}
+
+.nav-logo, .nav-icon {
+    margin: 30px 0px;
+}
+
+.nav-logo:hover,
+.nav-icon:hover {
+  transform: scale(1.1);
+  filter: brightness(1.2);
+  cursor: pointer;
+}
+
+  
+  /* Optional: style dropdown */
+  .dropdown-menu {
+    background-color: transparent !important;
+    border: none;
+  }
